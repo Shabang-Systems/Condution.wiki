@@ -1,1 +1,0 @@
-Welcome to the Condution API documentation! After launching Condution, you can `POST` to `http://localhost:32445` to interact with your user data.
